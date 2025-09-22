@@ -14,3 +14,4 @@ If you are developing a production application, we recommend using TypeScript wi
 ![image](https://github.com/user-attachments/assets/79dc4133-6663-4992-bbff-157d909a7dda)
 
 ![image](https://github.com/user-attachments/assets/29f901c0-0fa7-4d8d-b24c-e51ff4d43958)
+# Netflix-Clone-React
